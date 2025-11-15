@@ -1,0 +1,158 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-word: #5134ff;
+}
+
+h1 .animation-wrapper {
+  display: inline-flex;
+  background: var(--bg-word);
+  color: #fff;
+  border-radius: 8px;
+  padding: 4px;
+  overflow: hidden;
+}
+
+h1 .animation-wrapper span {
+  overflow: hidden;
+  background: var(--bg-word);
+}
+
+h1 .animation-wrapper span:first-child {
+  display: inline-block;
+  width: 0;
+  animation: firstAnimation 7s infinite;
+}
+
+@keyframes firstAnimation {
+  0% {
+    width: fit-content;
+  }
+  20% {
+    width: 0;
+  }
+  40% {
+    width: 0;
+  }
+  60% {
+    width: 0;
+  }
+  80% {
+    width: 0;
+  }
+  100% {
+    width: fit-content;
+  }
+}
+
+h1 .animation-wrapper span:nth-child(2) {
+  display: inline-block;
+  width: 0;
+  animation: secondAnimation 7s infinite;
+}
+
+@keyframes secondAnimation {
+  0% {
+    width: 0;
+  }
+  20% {
+    width: fit-content;
+  }
+  40% {
+    width: 0;
+  }
+  60% {
+    width: 0;
+  }
+  80% {
+    width: 0;
+  }
+  100% {
+    width: 0;
+  }
+}
+
+h1 .animation-wrapper span:nth-child(3) {
+  display: inline-block;
+  width: 0;
+  animation: thirdAnimation 7s infinite;
+}
+
+@keyframes thirdAnimation {
+  0% {
+    width: 0;
+  }
+  20% {
+    width: 0;
+  }
+  40% {
+    width: fit-content;
+  }
+  60% {
+    width: 0;
+  }
+  80% {
+    width: 0;
+  }
+  100% {
+    width: 0;
+  }
+}
+
+h1 .animation-wrapper span:nth-child(4) {
+  display: inline-block;
+  width: 0;
+  animation: forthAnimation 7s infinite;
+}
+
+@keyframes forthAnimation {
+  0% {
+    width: 0;
+  }
+  20% {
+    width: 0;
+  }
+  40% {
+    width: 0;
+  }
+  60% {
+    width: fit-content;
+  }
+  80% {
+    width: 0;
+  }
+  100% {
+    width: 0;
+  }
+}
+
+h1 .animation-wrapper span:nth-child(5) {
+  display: inline-block;
+  width: 0;
+  animation: fifthAnimation 7s infinite;
+}
+
+@keyframes fifthAnimation {
+  0% {
+    width: 0;
+  }
+  20% {
+    width: 0;
+  }
+  40% {
+    width: 0;
+  }
+  60% {
+    width: 0;
+  }
+  80% {
+    width: fit-content;
+  }
+  100% {
+    width: 0;
+  }
+}
